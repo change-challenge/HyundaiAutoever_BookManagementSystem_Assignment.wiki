@@ -1,14 +1,14 @@
 ## <img width="60px" heigh="30px" src="https://github.com/change-challenge/HyundaiAutoever_BookManagementSystem_Assignment/assets/59588256/ec2299bd-4345-40a1-a3fb-895b07e8464d"  /> <br/> 현대오토에버 도서관리시스템
 - [Home](https://github.com/change-challenge/HyundaiAutoever_BookManagementSystem_Assignment/wiki)
 
-## 📔 산출물
-- [요구사항 정의서](https://docs.google.com/spreadsheets/d/1Y16CKIEajJHjlI5Sb8ESg1rXP3kadQxb1em-M9SlFNQ/edit?usp=sharing) 🎨
-- [아키텍쳐 설계서]() 🔗
-- [화면설계서](https://www.figma.com/file/boWGLA6Pjrjcu3LbaYBNIN/Website-Wireframes-UI-Kit-%7C-BRIX-Templates-(Community)?type=design&node-id=308%3A2814&mode=design&t=Qxo1ztPHctbUlHtX-1) 🧩
-- [테이블 정의서](https://docs.google.com/spreadsheets/d/1EBJDLMoEDpzIDrBkK0DS_wbMqx2BMt8796KWTmQsVBg/edit?usp=sharing) 📚
-- [물리ERD]() ☄️
-- [통합테스트 시나리오]() ☄️
-- [단위테스트 시나리오]() ☄️
+## 🔗 산출물
+- [요구사항 정의서](https://docs.google.com/spreadsheets/d/1Y16CKIEajJHjlI5Sb8ESg1rXP3kadQxb1em-M9SlFNQ/edit?usp=sharing) 
+- [아키텍쳐 설계서]() 
+- [화면설계서](https://www.figma.com/file/boWGLA6Pjrjcu3LbaYBNIN/Website-Wireframes-UI-Kit-%7C-BRIX-Templates-(Community)?type=design&node-id=308%3A2814&mode=design&t=Qxo1ztPHctbUlHtX-1) 
+- [테이블 정의서](https://docs.google.com/spreadsheets/d/1EBJDLMoEDpzIDrBkK0DS_wbMqx2BMt8796KWTmQsVBg/edit?usp=sharing) 
+- [물리ERD]() 
+- [통합테스트 시나리오]() 
+- [단위테스트 시나리오]() 
 
 ## 🤝 Rules
 - [그라운드 룰]() ⛳️
