@@ -8,7 +8,7 @@
 - [테이블 정의서](https://docs.google.com/spreadsheets/d/1EBJDLMoEDpzIDrBkK0DS_wbMqx2BMt8796KWTmQsVBg/edit?usp=sharing) 
 - [물리ERD](https://docs.google.com/spreadsheets/d/1ZLjyO1HrTp9Os9KmenoWzWo8lEaDSHEmMhKhiLZukrI/edit?usp=sharing) 
 - [통합테스트 시나리오](https://docs.google.com/spreadsheets/d/1QFbkqskjg0c2PicN63BzSD2DDTWI3ouVPdVCCJBFOhk/edit?usp=sharing) 
-- [단위테스트 시나리오]() 
+- [단위테스트 시나리오](https://docs.google.com/spreadsheets/d/1u1dZSxZzowPVs9LJNVURj_iKcLImNLDE_M_Wd1Ttmog/edit?usp=sharing) 
 
 ## 🤝 Rules
 - [Git 컨벤션](https://github.com/change-challenge/HyundaiAutoever_BookManagementSystem_Assignment/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98) ⛳️
