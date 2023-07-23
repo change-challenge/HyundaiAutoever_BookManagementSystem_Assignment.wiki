@@ -22,5 +22,5 @@
 ## 정보구조도
 <div align="center">  
 
-<img width="70%" src="https://github.com/change-challenge/HyundaiAutoever_BookManagementSystem_Assignment/assets/59588256/c1fe65d3-b538-476b-943b-c3a7043ad633"/>
+<img width="90%" src="https://github.com/change-challenge/HyundaiAutoever_BookManagementSystem_Assignment/assets/59588256/c1fe65d3-b538-476b-943b-c3a7043ad633"/>
 </div>
