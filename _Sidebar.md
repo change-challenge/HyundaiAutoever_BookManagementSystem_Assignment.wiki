@@ -3,7 +3,7 @@
 
 ## 🔗 산출물
 - [요구사항 정의서](https://docs.google.com/spreadsheets/d/1Y16CKIEajJHjlI5Sb8ESg1rXP3kadQxb1em-M9SlFNQ/edit?usp=sharing) 
-- [아키텍쳐 설계서 & 기술 스택]() 
+- [아키텍쳐 설계서 & 기술 스택](https://github.com/change-challenge/HyundaiAutoever_BookManagementSystem_Assignment/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EC%84%A4%EA%B3%84%EC%84%9C) 
 - [화면설계서](https://www.figma.com/file/boWGLA6Pjrjcu3LbaYBNIN/Website-Wireframes-UI-Kit-%7C-BRIX-Templates-(Community)?type=design&node-id=308%3A2814&mode=design&t=Qxo1ztPHctbUlHtX-1) 
 - [테이블 정의서](https://docs.google.com/spreadsheets/d/1EBJDLMoEDpzIDrBkK0DS_wbMqx2BMt8796KWTmQsVBg/edit?usp=sharing) 
 - [물리ERD](https://docs.google.com/spreadsheets/d/1ZLjyO1HrTp9Os9KmenoWzWo8lEaDSHEmMhKhiLZukrI/edit?usp=sharing) 
