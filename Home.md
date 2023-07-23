@@ -1,5 +1,5 @@
 <div align="center">
-<h1> <img width="30%" src="https://github.com/change-challenge/HyundaiAutoever_BookManagementSystem_Assignment/assets/59588256/ec2299bd-4345-40a1-a3fb-895b07e8464d"  /> <br/> 현대오토에버 도서관리시스템
+<h1> <img width="30%" src="https://github.com/change-challenge/HyundaiAutoever_BookManagementSystem_Assignment/assets/59588256/ec2299bd-4345-40a1-a3fb-895b07e8464d"  /> <br/> 현대오토에버 도서관리시스템  
 </h1>
 </div>
 
