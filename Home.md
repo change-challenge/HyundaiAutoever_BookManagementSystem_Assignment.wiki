@@ -1,4 +1,8 @@
-# <img width="100px" heigh="50px" src="https://github.com/change-challenge/HyundaiAutoever_BookManagementSystem_Assignment/assets/59588256/ec2299bd-4345-40a1-a3fb-895b07e8464d"  /> 현대오토오에버 도서관리시스템
+<div align="center">
+<img width="30%" src="https://github.com/change-challenge/HyundaiAutoever_BookManagementSystem_Assignment/assets/59588256/ec2299bd-4345-40a1-a3fb-895b07e8464d"  /> 
+</div>
+
+# 현대오토오에버 도서관리시스템
 
 ## 개요
 기업 내 도서 및 자료를 효율적으로 관리하기 위한 도서관리시스템 개발
