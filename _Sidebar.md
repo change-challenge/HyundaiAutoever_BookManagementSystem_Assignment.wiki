@@ -12,7 +12,7 @@
 
 ## 🤝 Rules
 - [Git 컨벤션](https://github.com/change-challenge/HyundaiAutoever_BookManagementSystem_Assignment/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98) ⛳️
-- [컨벤션]() 📐
+- [컨벤션](https://github.com/change-challenge/HyundaiAutoever_BookManagementSystem_Assignment/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98) 📐
 
 <br> 
 </div>
