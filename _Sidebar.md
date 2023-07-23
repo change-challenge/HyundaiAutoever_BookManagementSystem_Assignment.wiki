@@ -11,7 +11,7 @@
 - [단위테스트 시나리오]() 
 
 ## 🤝 Rules
-- [git 컨벤션]() ⛳️
+- [Git 컨벤션](https://github.com/change-challenge/HyundaiAutoever_BookManagementSystem_Assignment/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98) ⛳️
 - [컨벤션]() 📐
 
 <br> 
