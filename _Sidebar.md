@@ -6,7 +6,7 @@
 - [아키텍쳐 설계서]() 
 - [화면설계서](https://www.figma.com/file/boWGLA6Pjrjcu3LbaYBNIN/Website-Wireframes-UI-Kit-%7C-BRIX-Templates-(Community)?type=design&node-id=308%3A2814&mode=design&t=Qxo1ztPHctbUlHtX-1) 
 - [테이블 정의서](https://docs.google.com/spreadsheets/d/1EBJDLMoEDpzIDrBkK0DS_wbMqx2BMt8796KWTmQsVBg/edit?usp=sharing) 
-- [물리ERD]() 
+- [물리ERD](https://docs.google.com/spreadsheets/d/1ZLjyO1HrTp9Os9KmenoWzWo8lEaDSHEmMhKhiLZukrI/edit?usp=sharing) 
 - [통합테스트 시나리오]() 
 - [단위테스트 시나리오]() 
 
