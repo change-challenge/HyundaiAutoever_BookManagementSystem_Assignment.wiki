@@ -1,4 +1,5 @@
-## 🏠 [Home](https://github.com/TravelMockPlanner/TravelMockPlanner/wiki)
+## <img width="60px" heigh="30px" src="https://github.com/change-challenge/HyundaiAutoever_BookManagementSystem_Assignment/assets/59588256/ec2299bd-4345-40a1-a3fb-895b07e8464d"  /> 현대오토에버 도서관리시스템
+- [Home](https://github.com/change-challenge/HyundaiAutoever_BookManagementSystem_Assignment/wiki)
 
 ## 📔 산출물
 - [요구사항 정의서](https://docs.google.com/spreadsheets/d/1Y16CKIEajJHjlI5Sb8ESg1rXP3kadQxb1em-M9SlFNQ/edit?usp=sharing) 🎨
